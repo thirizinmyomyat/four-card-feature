@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --Red: hsl(0, 78%, 62%);
+  --Cyan: hsl(180, 62%, 55%);
+  --Orange: hsl(34, 97%, 64%);
+  --Blue: hsl(212, 86%, 64%);
+  --Grey-500: hsl(234, 12%, 34%);
+  --Grey-400: hsl(212, 6%, 44%);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  font-size: 15px;
+  background-color: hsl(0, 0%, 98%);
+  color: var(--Grey-400);
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 30px;
+}
+
+
+.heading {
+  text-align: center;
+  margin-bottom: 60px;
+  max-width: 500px;
+}
+
+.heading-1 {
+  font-size: 1.5rem;
+  font-weight: 200;
+  color: var(--Grey-500);
+}
+
+.heading-2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--Grey-500);
+  margin-bottom: 15px;
+}
+
+.heading-text {
+  font-size: 1rem;
+  opacity: 0.6;
+}
+
+/* Card General Styles */
+.card-one, .card-two, .card-three, .card-four {
+  max-width: 350px;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.card-title {
+  color: var(--Grey-500);
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-content {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-top: 30px;
+  width: 64px;
+}
+
+
+.card-one { border-top: 4px solid var(--Cyan); }
+.card-two { border-top: 4px solid var(--Red); }
+.card-three { border-top: 4px solid var(--Orange); }
+.card-four { border-top: 4px solid var(--Blue); }
+
+
+@media (min-width: 1000px) {
+  .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1110px;
+    margin: 0 auto;
+    align-items: center;
+  }
+
+  .heading {
+    grid-column: 1 / span 3;
+    margin-bottom: 30px;
+    justify-self: center;
+  }
+
+  .heading-1, .heading-2 {
+    font-size: 2.2rem;
+  }
+
+  /* Card Placement */
+  .card-one {
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    margin: 0;
+  }
+
+  .card-two {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0;
+  }
+
+  .card-three {
+    grid-column: 2;
+    grid-row: 3;
+    margin: 0;
+  }
+
+  .card-four {
+    grid-column: 3;
+    grid-row: 2 / span 2;
+    margin: 0;
+  }
+}
